@@ -1,5 +1,5 @@
 {
-  "name": "roshan-confirmation-toast",
+  "name": "roshan-confirm-toast",
   "version": "1.0.0",
   "description": "A confirmation toast with 'Confirm' or 'Cancel' option which should be performed before a serious operation.",
   "keywords": [
