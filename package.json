@@ -1,0 +1,32 @@
+{
+  "name": "roshan-confirmation-toast",
+  "version": "1.0.0",
+  "description": "A confirmation toast with 'Confirm' or 'Cancel' option which should be performed before a serious operation.",
+  "keywords": [
+    "toast",
+    "react",
+    "confirmation",
+    "popup"
+  ],
+  "homepage": "https://github.com/sroshann/Confirm-toast#readme",
+  "bugs": {
+    "url": "https://github.com/sroshann/Confirm-toast/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sroshann/Confirm-toast.git"
+  },
+  "license": "ISC",
+  "author": "Shamil Roshan N",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "framer-motion": "^14.14.0"
+  },
+  "devDependencies": {
+    "react": "^19.3.1"
+  }
+}
