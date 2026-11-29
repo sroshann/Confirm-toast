@@ -1,2 +1,1 @@
-import Confirm from "./component/Confirm"
-export { Confirm }
+export { Confirm } from "./component/Confirm"
