@@ -19,26 +19,37 @@
   "license": "ISC",
   "author": "Shamil Roshan N",
   "type": "commonjs",
-  "main": "./dist/index.cjs",
+  "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "scripts": {
-    "build": "tsup"
+    "build": "tsup && npx @tailwindcss/cli -i src/styles.css -o dist/styles.css --minify",
+    "test": "vitest run"
   },
   "exports": {
     ".": {
-      "require": "./dist/index.cjs",
+      "require": "./dist/index.js",
       "import": "./dist/index.mjs"
-    }
+    },
+    "./styles.css": "./dist/styles.css"
   },
   "files": [
     "dist"
   ],
   "peerDependencies": {
+    "react": ">=17",
     "framer-motion": "^14.14.0"
   },
   "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "framer-motion": "^14.14.0",
+    "jsdom": "^31.0.1",
     "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
     "tsup": "^9.0.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }

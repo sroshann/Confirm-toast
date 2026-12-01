@@ -1,6 +1,5 @@
 import React from 'react'
 import { motion } from 'framer-motion'
-import './Confirm.css'
 
 /**
  * @param {string} description - It contains what should be displayed on the box
@@ -16,18 +15,18 @@ export function Confirm({ description, execution, params, final }) {
     }
     const cancel = () => final( false )
     return (
-        <section id='confirm-popup-root'>
-            <motion.div 
-                id="pop-up"
+        <section className="absolute top-5 flex justify-center w-full h-fit z-10">
+            <motion.div
+                className="max-w-[40%] w-fit h-fit bg-[#252525] text-white flex flex-col gap-y-[7px] justify-center items-center rounded-[10px] py-[13px] px-0 shadow-[0px_4px_26.5px_rgba(0,0,0,0.25)]"
                 initial={{ y : -50, opacity : 0 }}
                 animate={{ y : 0, opacity : 1 }}
                 exit={{ y : -50, opacity : 0 }}
                 transition={{ duration : 0.4 }}
             >
-                <p id='pop-desc'>{ description }</p>
-                <div>
-                    <button onClick={ confirm } >Confirm</button>
-                    <button onClick={ cancel } >Cancel</button>
+                <p className="m-0 text-center max-w-[73%] text-[0.85rem] leading-[1.3]">{ description }</p>
+                <div className="flex gap-x-2">
+                    <button onClick={ confirm } className="border-0 w-20 h-[30px] rounded-[5px] cursor-pointer text-white text-[12.5px] bg-[red]">Confirm</button>
+                    <button onClick={ cancel } className="border-0 w-20 h-[30px] rounded-[5px] cursor-pointer text-white text-[12.5px] bg-[#016BF8]">Cancel</button>
                 </div>
             </motion.div>
         </section>
